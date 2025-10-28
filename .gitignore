@@ -1,0 +1,7 @@
+__pycache__/*
+engines/*
+!engines
+games/*
+!games
+results.txt
+test.ipynb

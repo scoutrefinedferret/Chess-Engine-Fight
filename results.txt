@@ -1,0 +1,15 @@
+[Stockfish vs. Dragon]
+Stockfish Win Rate: 0.76
+Dragon Win Rate: 0.16
+Draw Rate: 0.08
+
+[Stockfish vs. Lc0]
+Stockfish Win Rate: 0.58
+Lc0 Win Rate: 0.1
+Draw Rate: 0.32
+
+[Lc0 vs. Dragon]
+Lc0 Win Rate: 0.34
+Dragon Win Rate: 0.4
+Draw Rate: 0.26
+
